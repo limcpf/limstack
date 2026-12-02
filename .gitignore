@@ -1,2 +1,6 @@
 /.superpowers/
 /.zed/
+/node_modules/
+dist/
+.env
+.astro/

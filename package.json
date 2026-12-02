@@ -16,5 +16,8 @@
     "url": "https://github.com/limcpf"
   },
   "license": "UNLICENSED",
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "astro": "^7.4.13"
+  }
 }
