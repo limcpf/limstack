@@ -6,10 +6,10 @@
     "doc": "docs"
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "test": "node --test --test-reporter=spec"
+    "dev": "node scripts/limstack.mjs dev",
+    "build": "node scripts/limstack.mjs build",
+    "test": "node --test --test-reporter=spec",
+    "preview": "astro preview"
   },
   "author": {
     "name": "limcpf",

@@ -1,5 +1,3 @@
-type LimstackConfig = {
-  "imageBaseUrl": string;
+export default interface LimstackConfig {
+  imageBaseUrl: string;
 }
-
-export default LimstackConfig;
